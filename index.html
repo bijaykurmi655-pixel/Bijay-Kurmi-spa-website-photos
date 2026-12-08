@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bijay Kurmi | Sports & Therapeutic Massage Specialist</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for clean UI & Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#172033',
+                            900: '#0f172a',
+                            950: '#090d16',
+                        },
+                        emerald: {
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-600 selection:text-white">
+
+    <!-- =====================================================================
+         EASY CONFIGURATION VARIABLES (Update Phone, Address & Socials Here)
+         ===================================================================== -->
+    <script>
+        const CONFIG = {
+            name: "Bijay Kurmi",
+            // WhatsApp number (country code + 10-digit number without '+' or spaces)
+            whatsappNumber: "918018562327", 
+            displayPhone: "+91 80185 62327",
+            telLink: "tel:+918018562327",
+            address: "AWHO, Sector C, nearby Iyengar Bakery, Bowenpally",
+            instagramUrl: "https://www.instagram.com/bijay.kurmi.1694?knvt=NDQ5MHI4cnZwcjRr"
+        };
+    </script>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand / Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-slate-900 text-emerald-400 flex items-center justify-center font-display font-bold text-lg shadow-sm group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                        BK
+                    </div>
+                    <div>
+                        <span class="block font-display font-bold text-slate-900 text-lg leading-tight tracking-tight">Bijay Kurmi</span>
+                        <span class="block text-xs font-medium text-emerald-700 tracking-wide uppercase">Sports & Injury Therapy</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-sm font-medium text-slate-600 hover:text-emerald-600 transition-colors">Services</a>
+                    <a href="#about" class="text-sm font-medium text-slate-600 hover:text-emerald-600 transition-colors">About Bijay</a>
+                    <a href="#process" class="text-sm font-medium text-slate-600 hover:text-emerald-600 transition-colors">How It Works</a>
+                    <a href="#booking" class="text-sm font-medium text-slate-600 hover:text-emerald-600 transition-colors">Quick Book</a>
+                    <a href="#contact" class="text-sm font-medium text-slate-600 hover:text-emerald-600 transition-colors">Contact</a>
+                </nav>
+
+                <!-- Primary CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <a id="nav-whatsapp-btn" href="https://wa.me/918018562327?text=Hi%20Bijay,%20I%20would%20like%20to%20inquire%20about%20a%20massage%20session." target="_blank" rel="noopener noreferrer" 
+                       class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2.5 sm:px-5 sm:py-2.5 rounded-xl shadow-sm hover:shadow transition-all">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span class="hidden sm:inline">Book via WhatsApp</span>
+                        <span class="sm:hidden">Book</span>
+                    </a>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#services" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-emerald-600">Services</a>
+            <a href="#about" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-emerald-600">About Bijay</a>
+            <a href="#process" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-emerald-600">How It Works</a>
+            <a href="#booking" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-emerald-600">Quick Book</a>
+            <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-emerald-600">Contact & Location</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-slate-900 text-white overflow-hidden">
+        <!-- Subtle decorative background pattern -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-emerald-500 blur-3xl"></div>
+            <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-teal-400 blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Copy & CTAs -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs sm:text-sm font-semibold tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Professional Sports & Rehabilitation Massage
+                    </div>
+
+                    <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15]">
+                        Recover Faster. <br class="hidden sm:inline">
+                        Move Pain-Free. <br>
+                        <span class="text-emerald-400">Perform at Your Peak.</span>
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Hi, I’m <strong class="text-white font-semibold">Bijay Kurmi</strong>. I provide specialized sports massage, deep-tissue gym recovery, targeted injury rehabilitation, and customized therapeutic sessions for athletes, fitness enthusiasts, and anyone seeking lasting physical relief.
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a id="hero-whatsapp-btn" href="https://wa.me/918018562327?text=Hello%20Bijay,%20I%20would%20like%20to%20book%20a%20massage%20session." target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold px-7 py-4 rounded-xl shadow-lg shadow-emerald-500/20 transition-all text-base">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            Book Your Session on WhatsApp
+                        </a>
+                        <a href="#services"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 font-semibold px-7 py-4 rounded-xl transition-all text-base">
+                            Explore Services
+                            <i class="fa-solid fa-arrow-down text-sm text-emerald-400"></i>
+                        </a>
+                    </div>
+
+                    <!-- Trust Indicators -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-display text-xl sm:text-2xl font-bold text-white">100%</p>
+                            <p class="text-xs text-slate-400">Tailored Sessions</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-xl sm:text-2xl font-bold text-white">Athletes</p>
+                            <p class="text-xs text-slate-400">& Gym Recovery</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-xl sm:text-2xl font-bold text-white">On-Request</p>
+                            <p class="text-xs text-slate-400">Studio or Home Visit</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Hero Showcase Card (1000170011.png) -->
+                <div class="lg:col-span-5">
+                    <div class="relative max-w-md mx-auto">
+                        <!-- Accent Frame -->
+                        <div class="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-emerald-500/30 to-teal-500/10 blur-md"></div>
+                        <div class="relative rounded-2xl overflow-hidden border-2 border-slate-700/80 shadow-2xl bg-slate-800 aspect-[4/4]">
+                            <img src="https://raw.githubusercontent.com/bijaykurmi655-pixel/Bijay-Kurmi-spa-website-photos/main/file_00000000dfb882118504a2eeb63520cb.png" 
+                                 alt="Bijay Kurmi performing therapeutic back massage" 
+                                 onerror="this.onerror=null; this.src='https://placehold.co/600x600/1e293b/10b981?text=Bijay+Kurmi+Therapy';"
+                                 class="w-full h-full object-cover object-[center_22%] transition-transform duration-500 hover:scale-[1.02]">
+                            
+                            <!-- Subtle bottom gradient & badge overlay -->
+                            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/95 via-slate-950/60 to-transparent p-5">
+                                <div class="flex items-center justify-between gap-3">
+                                    <div>
+                                        <p class="font-display font-bold text-white text-lg leading-tight">Bijay Kurmi</p>
+                                        <p class="text-emerald-400 text-xs font-medium mt-0.5">Certified Sports & Therapeutic Bodywork</p>
+                                    </div>
+                                    <a id="hero-ig-badge" href="https://www.instagram.com/bijay.kurmi.1694?knvt=NDQ5MHI4cnZwcjRr" target="_blank" rel="noopener noreferrer" 
+                                       aria-label="Follow Bijay Kurmi on Instagram"
+                                       class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 backdrop-blur-md hover:bg-pink-600 text-white text-xs font-semibold shrink-0 transition-colors">
+                                        <i class="fa-brands fa-instagram text-base"></i>
+                                        <span>Instagram</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Services Section -->
+    <section id="services" class="py-20 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-emerald-600 font-semibold text-sm uppercase tracking-wider">Specialized Treatments</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                    Targeted Massage Therapy for Every Body
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Whether you are preparing for competition, recovering from heavy lifting, rehabilitating an injury, or simply relieving everyday tension, each session is customized to your body's needs.
+                </p>
+            </div>
+
+            <!-- 4-Card Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Service 1: Athletic & Sports Massage -->
+                <div class="group bg-slate-50 hover:bg-white rounded-2xl p-8 border border-slate-200/90 hover:border-emerald-500/50 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl mb-6 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-person-running"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Athletic & Sports Massage</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-5">
+                            Designed for competitive and recreational athletes. Enhances circulation, improves joint range of motion, prevents soft-tissue strain, and accelerates post-match or post-race recovery.
+                        </p>
+                        <ul class="space-y-2 text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600 text-xs"></i> Pre-event muscle activation & flexibility</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600 text-xs"></i> Post-event lactic acid & fatigue clearance</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600 text-xs"></i> Sport-specific muscle group focus</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceForBooking('Athletic & Sports Massage')" 
+                            class="w-full py-3 px-4 rounded-xl bg-white group-hover:bg-slate-900 text-slate-900 group-hover:text-white border border-slate-300 group-hover:border-slate-900 font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        Select This Service <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Service 2: Fitness & Gym Recovery -->
+                <div class="group bg-slate-50 hover:bg-white rounded-2xl p-8 border border-slate-200/90 hover:border-emerald-500/50 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl mb-6 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-dumbbell"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Fitness & Gym Recovery</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-5">
+                            Built for lifters, CrossFitters, and gym enthusiasts. Relieves tight fascia, reduces Delayed Onset Muscle Soreness (DOMS), and restores mobility so you can train consistently without burnout.
+                        </p>
+                        <ul class="space-y-2 text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600 text-xs"></i> Deep tissue release for tight back, shoulders & legs</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600 text-xs"></i> Faster recovery between heavy training blocks</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600 text-xs"></i> Assisted stretching & posture alignment</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceForBooking('Fitness & Gym Recovery')" 
+                            class="w-full py-3 px-4 rounded-xl bg-white group-hover:bg-slate-900 text-slate-900 group-hover:text-white border border-slate-300 group-hover:border-slate-900 font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        Select This Service <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Service 3: Injury Rehabilitation & Pain Relief -->
+                <div class="group bg-slate-50 hover:bg-white rounded-2xl p-8 border border-slate-200/90 hover:border-emerald-500/50 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl mb-6 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-kit-medical"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Injury Rehabilitation & Pain Relief</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-5">
+                            Focused therapeutic bodywork for muscle pulls, stiff necks, lower back pain, shoulder impingement tension, and stubborn trigger points that restrict daily movement.
+                        </p>
+                        <ul class="space-y-2 text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600 text-xs"></i> Trigger point & myofascial knot release</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600 text-xs"></i> Gentle, progressive tension breakdown</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600 text-xs"></i> Mobility restoration after strains or stiffness</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceForBooking('Injury Rehabilitation & Pain Relief')" 
+                            class="w-full py-3 px-4 rounded-xl bg-white group-hover:bg-slate-900 text-slate-900 group-hover:text-white border border-slate-300 group-hover:border-slate-900 font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        Select This Service <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Service 4: Custom & On-Request Massage -->
+                <div class="group bg-slate-50 hover:bg-white rounded-2xl p-8 border border-slate-200/90 hover:border-emerald-500/50 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl mb-6 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-spa"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Custom & On-Request Massage</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-5">
+                            Available for anyone who requests—whether you work long desk hours, experience travel fatigue, or simply want a restorative full-body massage calibrated to your exact pressure preference.
+                        </p>
+                        <ul class="space-y-2 text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600 text-xs"></i> Adjustable pressure (light, medium, or deep)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600 text-xs"></i> Full-body stress & nervous system relaxation</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600 text-xs"></i> Flexible scheduling & on-request sessions</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceForBooking('Custom / On-Request Massage')" 
+                            class="w-full py-3 px-4 rounded-xl bg-white group-hover:bg-slate-900 text-slate-900 group-hover:text-white border border-slate-300 group-hover:border-slate-900 font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        Select This Service <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Bijay Kurmi Section -->
+    <section id="about" class="py-20 sm:py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Story & Differentiators -->
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="text-emerald-400 font-semibold text-sm uppercase tracking-wider">About Your Therapist</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+                        Why Work With an Athlete-Focused Massage Specialist?
+                    </h2>
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+                        I’m <strong class="text-white">Bijay Kurmi</strong>. Having dedicated years to physical fitness, strength conditioning, and understanding how muscles respond under load, I know firsthand what tightness, overtraining, and nagging injuries feel like.
+                    </p>
+                    <p class="text-slate-300 text-base leading-relaxed">
+                        Unlike generic spa routines, my approach is grounded in practical body mechanics. I listen carefully to where you hold tension or pain, assess restricted movement patterns, and apply focused pressure and recovery techniques that leave you feeling lighter, looser, and genuinely restored.
+                    </p>
+
+                    <!-- Key Highlights -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="bg-slate-800/70 border border-slate-700/80 p-4 rounded-xl">
+                            <div class="flex items-center gap-2.5 text-emerald-400 font-semibold text-sm mb-1">
+                                <i class="fa-solid fa-shield-halved"></i> Safe & Professional
+                            </div>
+                            <p class="text-xs text-slate-300 leading-relaxed">Strict hygiene, respectful client care, and clear communication throughout every session.</p>
+                        </div>
+                        <div class="bg-slate-800/70 border border-slate-700/80 p-4 rounded-xl">
+                            <div class="flex items-center gap-2.5 text-emerald-400 font-semibold text-sm mb-1">
+                                <i class="fa-solid fa-sliders"></i> Calibrated Pressure
+                            </div>
+                            <p class="text-xs text-slate-300 leading-relaxed">From deep sports myofascial work to gentle injury care—always matched to your comfort.</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-3 flex flex-wrap items-center gap-4">
+                        <a id="about-ig-btn" href="https://www.instagram.com/bijay.kurmi.1694?knvt=NDQ5MHI4cnZwcjRr" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl bg-gradient-to-r from-purple-600 via-pink-600 to-orange-500 hover:opacity-95 text-white font-semibold text-sm shadow-md transition-all">
+                            <i class="fa-brands fa-instagram text-lg"></i>
+                            Connect on Instagram
+                        </a>
+                        <a href="#booking" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold text-sm transition-colors">
+                            Schedule a Session
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: First-Hand Athletic Insight Feature Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-7 sm:p-8 shadow-xl space-y-6">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-award"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-lg text-white">First-Hand Athletic Insight</h3>
+                                <p class="text-xs text-emerald-400 font-medium">Strength & Movement Focused Care</p>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Every muscle group works as part of a kinetic chain. Whether you are dealing with tight hamstrings from running, stiff shoulders from heavy pressing, or lower-back tension from daily posture, your session targets the root cause—not just the surface ache.
+                        </p>
+
+                        <div class="space-y-3 pt-2 border-t border-slate-700/80 text-sm">
+                            <div class="flex items-center gap-3 text-slate-200">
+                                <i class="fa-solid fa-circle-check text-emerald-400 text-xs"></i>
+                                <span>Targeted deep-tissue & myofascial release</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-slate-200">
+                                <i class="fa-solid fa-circle-check text-emerald-400 text-xs"></i>
+                                <span>Joint mobility & range-of-motion restoration</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-slate-200">
+                                <i class="fa-solid fa-circle-check text-emerald-400 text-xs"></i>
+                                <span>Personalized home & studio session options</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works / 3-Step Process -->
+    <section id="process" class="py-20 bg-slate-50 border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                <span class="text-emerald-600 font-semibold text-sm uppercase tracking-wider">Simple & Transparent</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900">How Your Session Works</h2>
+                <p class="text-slate-600 text-base">A structured, stress-free approach focused entirely on your physical recovery.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm relative">
+                    <div class="w-11 h-11 rounded-xl bg-slate-900 text-emerald-400 font-display font-bold text-lg flex items-center justify-center mb-5">
+                        01
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-slate-900 mb-2">Quick Consultation</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Message me on WhatsApp with your goals, tight areas, or any recent injuries. Before we begin, we briefly review your mobility and pressure preferences.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm relative">
+                    <div class="w-11 h-11 rounded-xl bg-slate-900 text-emerald-400 font-display font-bold text-lg flex items-center justify-center mb-5">
+                        02
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-slate-900 mb-2">Targeted Treatment</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Hands-on sports massage, deep tissue release, or rehabilitative bodywork tailored specifically to release muscle knots and restore blood flow.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm relative">
+                    <div class="w-11 h-11 rounded-xl bg-slate-900 text-emerald-400 font-display font-bold text-lg flex items-center justify-center mb-5">
+                        03
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-slate-900 mb-2">Recovery Guidance</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Walk away feeling loose and refreshed, along with simple post-session hydration and mobility tips to maintain your results longer.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Quick-Booking & WhatsApp Message Builder -->
+    <section id="booking" class="py-20 sm:py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-slate-900 rounded-3xl p-6 sm:p-10 lg:p-12 text-white shadow-2xl border border-slate-800">
+                <div class="text-center max-w-xl mx-auto mb-8 space-y-2">
+                    <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-semibold uppercase tracking-wider">Instant Booking</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-extrabold">Book Your Session via WhatsApp</h2>
+                    <p class="text-slate-300 text-sm sm:text-base">
+                        Customize your request below and send it directly to Bijay Kurmi on WhatsApp with one click.
+                    </p>
+                </div>
+
+                <form id="whatsapp-booking-form" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <!-- Client Name -->
+                        <div>
+                            <label for="client-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Your Name *</label>
+                            <input type="text" id="client-name" required placeholder="e.g., Rahul Sharma"
+                                   class="w-full px-4 py-3.5 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 focus:outline-none focus:border-emerald-500 text-sm">
+                        </div>
+
+                        <!-- Service Type -->
+                        <div>
+                            <label for="service-select" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Select Service *</label>
+                            <select id="service-select" 
+                                    class="w-full px-4 py-3.5 rounded-xl bg-slate-800 border border-slate-700 text-white focus:outline-none focus:border-emerald-500 text-sm">
+                                <option value="Athletic & Sports Massage">Athletic & Sports Massage</option>
+                                <option value="Fitness & Gym Recovery">Fitness & Gym Recovery</option>
+                                <option value="Injury Rehabilitation & Pain Relief">Injury Rehabilitation & Pain Relief</option>
+                                <option value="Custom / On-Request Massage">Custom / On-Request Massage</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <!-- Session Location Preference -->
+                        <div>
+                            <label for="location-pref" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Location Preference</label>
+                            <select id="location-pref" 
+                                    class="w-full px-4 py-3.5 rounded-xl bg-slate-800 border border-slate-700 text-white focus:outline-none focus:border-emerald-500 text-sm">
+                                <option value="Studio Visit">Studio Visit</option>
+                                <option value="Home / On-Site Visit (On Request)">Home / On-Site Visit (On Request)</option>
+                            </select>
+                        </div>
+
+                        <!-- Preferred Day / Time -->
+                        <div>
+                            <label for="preferred-time" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Preferred Day & Time</label>
+                            <input type="text" id="preferred-time" placeholder="e.g., Tomorrow evening around 6 PM"
+                                   class="w-full px-4 py-3.5 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 focus:outline-none focus:border-emerald-500 text-sm">
+                        </div>
+                    </div>
+
+                    <!-- Injury / Focus Notes -->
+                    <div>
+                        <label for="client-notes" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Focus Areas or Injury Details (Optional)</label>
+                        <textarea id="client-notes" rows="3" placeholder="Tell me about any sore muscles, lower back stiffness, shoulder pain, or upcoming sports event..."
+                                  class="w-full px-4 py-3 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 focus:outline-none focus:border-emerald-500 text-sm"></textarea>
+                    </div>
+
+                    <!-- Feedback Toast Container -->
+                    <div id="booking-feedback" class="hidden p-3.5 rounded-xl bg-emerald-500/20 border border-emerald-500/40 text-emerald-200 text-sm text-center"></div>
+
+                    <!-- Submit CTA -->
+                    <div class="pt-2">
+                        <button type="submit" 
+                                class="w-full py-4 px-6 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-base shadow-lg shadow-emerald-500/20 transition-all flex items-center justify-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            Send Booking Request on WhatsApp
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Socials Footer -->
+    <footer id="contact" class="bg-slate-950 text-slate-300 pt-16 pb-10 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800/80">
+                
+                <!-- Brand & Bio -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-display font-bold text-lg">
+                            BK
+                        </div>
+                        <div>
+                            <span class="block font-display font-bold text-white text-lg">Bijay Kurmi</span>
+                            <span class="block text-xs text-emerald-400 uppercase tracking-wider">Sports & Injury Massage Specialist</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed max-w-md">
+                        Dedicated to helping athletes, lifters, and everyday individuals recover from physical strain, rehabilitate muscular injuries, and move without pain.
+                    </p>
+
+                    <!-- Social Links -->
+                    <div class="pt-2">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">Connect & Follow</p>
+                        <div class="flex flex-wrap items-center gap-3">
+                            <!-- Instagram (Active Link) -->
+                            <a id="footer-ig-link" href="https://www.instagram.com/bijay.kurmi.1694?knvt=NDQ5MHI4cnZwcjRr" target="_blank" rel="noopener noreferrer"
+                               aria-label="Instagram"
+                               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-pink-600 text-white border border-slate-800 hover:border-pink-500 text-sm font-medium transition-all">
+                                <i class="fa-brands fa-instagram text-lg"></i>
+                                <span>Instagram</span>
+                            </a>
+
+                            <!-- WhatsApp (Active Link) -->
+                            <a id="footer-wa-link" href="https://wa.me/918018562327" target="_blank" rel="noopener noreferrer"
+                               aria-label="WhatsApp"
+                               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white border border-slate-800 hover:border-emerald-500 text-sm font-medium transition-all">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider">Services</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="#services" class="hover:text-emerald-400 transition-colors">Athletic & Sports Massage</a></li>
+                        <li><a href="#services" class="hover:text-emerald-400 transition-colors">Fitness & Gym Recovery</a></li>
+                        <li><a href="#services" class="hover:text-emerald-400 transition-colors">Injury Rehabilitation</a></li>
+                        <li><a href="#services" class="hover:text-emerald-400 transition-colors">Custom On-Request Massage</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Details (Active Phone & Placeholder Address) -->
+                <div class="lg:col-span-4 space-y-4">
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider">Contact & Location</h4>
+                    
+                    <div class="space-y-3 text-sm">
+                        <!-- Phone / WhatsApp -->
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-phone text-xs"></i>
+                            </div>
+                            <div>
+                                <a id="footer-phone-display" href="tel:+918018562327" class="text-white hover:text-emerald-400 font-medium transition-colors">+91 80185 62327</a>
+                                <p class="text-xs text-slate-500">Tap to call or message on WhatsApp for appointments</p>
+                            </div>
+                        </div>
+
+                        <!-- Studio / Service Address -->
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-location-dot text-xs"></i>
+                            </div>
+                            <div>
+                                <p class="text-white font-medium" id="footer-address-display">AWHO, Sector C, nearby Iyengar Bakery, Bowenpally</p>
+                                <p class="text-xs text-slate-500">Studio & Home Visits Available on Request</p>
+                            </div>
+                        </div>
+
+                        <!-- Hours -->
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-clock text-xs"></i>
+                            </div>
+                            <div>
+                                <p class="text-white font-medium">Mon – Sun: 7:00 AM – 9:00 PM</p>
+                                <p class="text-xs text-slate-500">By Prior Appointment</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="current-year"></span> Bijay Kurmi. All rights reserved.</p>
+                <p>Sports Recovery & Therapeutic Bodywork</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Mobile/Desktop WhatsApp Quick Button -->
+    <a id="floating-whatsapp-btn" href="https://wa.me/918018562327?text=Hi%20Bijay,%20I%20would%20like%20to%20book%20a%20massage%20session." target="_blank" rel="noopener noreferrer"
+       aria-label="Chat on WhatsApp"
+       class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-slate-950 shadow-xl shadow-emerald-950/40 flex items-center justify-center text-2xl transition-transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Interactive Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set Current Year
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // Sync CONFIG values across the DOM so updating CONFIG updates everything
+            const baseWaUrl = `https://wa.me/${CONFIG.whatsappNumber}`;
+            const defaultGreeting = encodeURIComponent(`Hi ${CONFIG.name}, I found your website and would like to inquire about a massage session.`);
+
+            document.getElementById('nav-whatsapp-btn').href = `${baseWaUrl}?text=${defaultGreeting}`;
+            document.getElementById('hero-whatsapp-btn').href = `${baseWaUrl}?text=${defaultGreeting}`;
+            document.getElementById('footer-wa-link').href = baseWaUrl;
+            document.getElementById('floating-whatsapp-btn').href = `${baseWaUrl}?text=${defaultGreeting}`;
+
+            document.getElementById('hero-ig-badge').href = CONFIG.instagramUrl;
+            document.getElementById('about-ig-btn').href = CONFIG.instagramUrl;
+            document.getElementById('footer-ig-link').href = CONFIG.instagramUrl;
+
+            const footerPhoneEl = document.getElementById('footer-phone-display');
+            footerPhoneEl.textContent = CONFIG.displayPhone;
+            footerPhoneEl.href = CONFIG.telLink;
+            document.getElementById('footer-address-display').textContent = CONFIG.address;
+
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // WhatsApp Custom Booking Form Handler
+            const bookingForm = document.getElementById('whatsapp-booking-form');
+            const feedbackBox = document.getElementById('booking-feedback');
+
+            bookingForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('client-name').value.trim();
+                const service = document.getElementById('service-select').value;
+                const locationPref = document.getElementById('location-pref').value;
+                const timePref = document.getElementById('preferred-time').value.trim();
+                const notes = document.getElementById('client-notes').value.trim();
+
+                if (!name) {
+                    feedbackBox.textContent = "Please enter your name before sending your booking request.";
+                    feedbackBox.classList.remove('hidden');
+                    return;
+                }
+
+                // Construct a clean, formatted WhatsApp message
+                let messageLines = [
+                    `Hello ${CONFIG.name}, I would like to book a massage session.`,
+                    ``,
+                    `*Name:* ${name}`,
+                    `*Service:* ${service}`,
+                    `*Location:* ${locationPref}`
+                ];
+
+                if (timePref) {
+                    messageLines.push(`*Preferred Time:* ${timePref}`);
+                }
+                if (notes) {
+                    messageLines.push(`*Notes / Focus Areas:* ${notes}`);
+                }
+
+                const encodedMessage = encodeURIComponent(messageLines.join('\n'));
+                const finalUrl = `${baseWaUrl}?text=${encodedMessage}`;
+
+                feedbackBox.textContent = "Opening WhatsApp with your pre-filled session details...";
+                feedbackBox.classList.remove('hidden');
+
+                window.open(finalUrl, '_blank', 'noopener,noreferrer');
+            });
+        });
+
+        // Helper when user clicks "Select This Service" on any Service Card
+        function selectServiceForBooking(serviceName) {
+            const selectEl = document.getElementById('service-select');
+            const bookingSection = document.getElementById('booking');
+            
+            if (selectEl) {
+                selectEl.value = serviceName;
+            }
+            if (bookingSection) {
+                bookingSection.scrollIntoView({ behavior: 'smooth' });
+                setTimeout(() => {
+                    document.getElementById('client-name').focus();
+                }, 600);
+            }
+        }
+    </script>
+</body>
+</html>
